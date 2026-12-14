@@ -8,5 +8,3 @@ services:
     envVars:
       - key: DATABASE_URL
         sync: false
-      - key: ASPNETCORE_URLS
-        value: http://0.0.0.0:8080
